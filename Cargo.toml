@@ -1,0 +1,22 @@
+[package]
+name = "assignment"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+
+chrono = "0.4.26"
+rust_decimal = "1.29.1"
+rust_decimal_macros = "1.29.1"
+
+
+# Feel free to add any dependencies you want to use!
+urlencoding = "2"
+hmac = "0.12"
+sha2 = "0.10"
+base64 = "0.22.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+percent-encoding = "2.3.2"
